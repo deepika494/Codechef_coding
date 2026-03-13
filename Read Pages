@@ -1,0 +1,13 @@
+
+# Number of test cases
+T = int(input().strip())
+
+for _ in range(T):
+    # Read N, X, Y
+    N, X, Y = map(int, input().split())
+
+    # Total pages Chef can read
+    if X * Y >= N:
+        print("YES")
+    else:
+        print("NO")
